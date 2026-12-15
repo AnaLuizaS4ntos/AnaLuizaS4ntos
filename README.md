@@ -10,9 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://analuizas4ntos.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-7955B5?style=for-the-badge"/>
-  </a>
   <img src="https://img.shields.io/badge/Open_to_Work-238636?style=for-the-badge"/>
 </p>
 
